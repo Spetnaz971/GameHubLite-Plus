@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Version-5.4.5-blue?style=for-the-badge" alt="Version"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Version-6.3.4-blue?style=for-the-badge" alt="Version"></a>
   <a href="#"><img src="https://img.shields.io/badge/OS-Android_14%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"></a>
   <a href="#"><img src="https://img.shields.io/badge/Root-Non_Requis-success?style=for-the-badge" alt="No Root"></a>
   <a href="#"><img src="https://img.shields.io/badge/Langue-FR-0055A4?style=for-the-badge" alt="Français"></a>
@@ -83,9 +83,6 @@ GameHubLite Plus est proposé en trois déclinaisons pour s'adapter au mieux à 
 ## ➕ Fonctionnalités exclusives à GHLP
 
 * 🇫🇷 **Interface :** traduite en français à 95 %.
-* 📝 **Correction :** résolution de la régression des performances (GH 5.3.X).
-* 🚀 **VRAM étendue :** augmentation de la limite de VRAM allouée (6, 8, 12 et 16 Go).
-* 🎮 **Boutique en ligne :** accès direct à la bibliothèque Epic Games Store.
 * ⚡ **Architecture UMA :** configuration universelle optimisée pour la traduction de DirectX 11/12 en appels Vulkan, afin d'exploiter pleinement le SoC et l'architecture à mémoire unifiée.
 * 🪫 **Énergie :** exclusion possible des optimisations batterie restrictives d'Android.
 
@@ -99,18 +96,20 @@ Android traite **nativement** GHLP comme un jeu vidéo AAA :
 * **Priorité native :** appliquée aux threads exécutés dynamiquement.
 * **Liberté de framerate :** empêche Android d'imposer sa propre limite de FPS par-dessus l'environnement Wine-Proton.
 * **Cadencement fluide :** micro-ajustements dynamiques continus réduisant les saccades et la latence.
+* **Compression de textures :** prise en charge des fonctions [BCN texture compression](https://github.com/leegao/bcn_layer).
+* **HLE natif :** Native HLE PC AAA Engine Aarch64.
 
 <a id="optiframe-generation"></a>
 ### 🖼️ Opti'Frame Generation
 
-* **6 préréglages disponibles :** ECO / FLOW / BAL (par défaut) / BOOST / CLEAR / MAX.
-* La sélection d'un préréglage charge automatiquement les valeurs de *flowScale* et du modèle d'IA.
-* Les profils **ECO/FLOW/BAL/BOOST** utilisent le modèle *Standard* (plus économique).
-* Les profils **CLEAR/MAX** utilisent le modèle *Clear* (traitement du flux optique plus intensif, moins d'images fantômes).
+* **6 préréglages disponibles :** ECO / FLUIDE / ÉQUILIBRÉ (par défaut) / AMÉLIORÉ / NETTETÉ / EXTRÊME.
+* La sélection d'un préréglage charge automatiquement les valeurs de *flowScale* et s'adapte en fonction du [modèle d'upscaler](https://github.com/michaelisomer-cyber/Winlator-NeuralScale) (GPU non NPU).
+* Les profils **ECO/FLUIDE** utilisent les modèles *Standard* SGSR2/FSR 3.1 (plus économiques).
+* Les profils **NETTETÉ/EXTRÊME** utilisent le modèle *FSR 4.1.2 Lite* (traitement du flux optique plus intensif, moins d'images fantômes).
 
 > ⚠️ **Snapdragon recommandé :** cette option peut apparaître sur des appareils non Adreno, mais la qualité de génération et les performances varient selon le pilote.
 
-> 🧪 **Précision :** ce n'est pas l'AI FrameGen de GameHub. **Opti'FrameGen est une implémentation propre à GameHubLite Plus**, développée par [SpetNaz971](https://github.com/Spetnaz971) et pensée pour une génération d'images de niveau PC, optimisée pour ARM.
+> 🧪 **Précision :** ce n'est pas l'AI FrameGen de GameHub. **Opti'FrameGen est une implémentation propre à GameHubLite Plus**, développée par [SpetNaz971](https://github.com/Spetnaz971) et refactorisée à l'aide des recherches d'[OMER MICHAELIS](https://github.com/michaelisomer-cyber), pour une génération d'images de niveau PC, optimisée pour ARM.
 
 <a id="gestionnaire-de-composants"></a>
 ### 🧰 Gestionnaire de composants
@@ -220,8 +219,9 @@ Ce projet est distribué gratuitement, à but non lucratif, et ne génère aucun
 * **GameHubLite :** [Python](https://github.com/) (créateur original) et [Producdevity](https://github.com/Producdevity/gamehub-lite) (responsable actuel).
 * **Intégration Epic :** [l'équipe GameNative](https://github.com/utkarshdalal/GameNative). Le pipeline de la boutique, le flux d'authentification, l'architecture de téléchargement et la synchronisation de la bibliothèque sont basés sur leurs recherches et leur implémentation.
 * **Gestionnaire de composants :** inspiré de la technique de [The412Banner](https://github.com/The412Banner).
-* **GameHubLite Plus v6.3.0 :** basée sur les recherches de [Bannerhub v6](https://github.com/The412Banner/bannerhub-revanced).
+* **GameHubLite Plus v6.3.4 :** basée sur les recherches de [Bannerhub v6](https://github.com/The412Banner/bannerhub-revanced).
 * **Compatibilité BCN :** inspirée des recherches de l'ingénieur [Lee Gao](https://github.com/leegao/bionic-vulkan-wrapper/).
+* **FSR 4.1.2 Lite/FSR 3.1 :** implémentation inspirée des recherches d'[OMER MICHAELIS](https://github.com/michaelisomer-cyber/Winlator-NeuralScale).
 * **Outils d'émulation et pilotes :** les couches de compatibilité ([Wine](https://github.com/wine-mirror/wine), [Proton](https://github.com/valvesoftware/proton), [DXVK](https://github.com/doitsujin/DXVK), [VKD3D-PROTON](https://github.com/HansKristian-Work/vkd3d-proton), [Box64](https://github.com/ptitseb/box64), [FEXCore](https://github.com/FEX-Emu/FEX)) ainsi que les pilotes GPU tiers demeurent la propriété stricte de leurs créateurs respectifs et sont régis par leurs propres licences d'origine.
 
 **3. Clause de non-responsabilité (as-is)**
