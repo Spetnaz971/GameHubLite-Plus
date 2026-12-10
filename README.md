@@ -218,10 +218,10 @@ Les implémentations, scripts et algorithmes développés spécifiquement pour *
 Ce projet est distribué gratuitement, à but non lucratif, et ne génère aucun revenu. Il s'appuie sur le travail de la communauté :
 * **GameHubLite :** [Python](https://github.com/) (créateur original) et [Producdevity](https://github.com/Producdevity/gamehub-lite) (responsable actuel).
 * **Intégration Epic :** [l'équipe GameNative](https://github.com/utkarshdalal/GameNative). Le pipeline de la boutique, le flux d'authentification, l'architecture de téléchargement et la synchronisation de la bibliothèque sont basés sur leurs recherches et leur implémentation.
-* **Gestionnaire de composants :** inspiré de la technique de [The412Banner](https://github.com/The412Banner).
-* **GameHubLite Plus v6.3.4 :** basée sur les recherches de [Bannerhub v6](https://github.com/The412Banner/bannerhub-revanced).
+* **Gestionnaire de composants :** inspiré de la technique de [Bannerhub-ReVanced](https://github.com/The412Banner/bannerhub-revanced).
+* **GameHubLite Plus v6.3.4 :** basée sur les recherches de [Bannerhub v6](https://github.com/The412Banner/bannerhub-revanced/releases/tag/v1.0.2-631).
 * **Compatibilité BCN :** inspirée des recherches de l'ingénieur [Lee Gao](https://github.com/leegao/bionic-vulkan-wrapper/).
-* **FSR 4.1.2 Lite/FSR 3.1 :** implémentation inspirée des recherches d'[OMER MICHAELIS](https://github.com/michaelisomer-cyber/Winlator-NeuralScale).
+* **FSR 4.1.2 Lite/FSR 3.1 :** inspirée des recherches d'[OMER MICHAELIS](https://github.com/michaelisomer-cyber/Winlator-NeuralScale).
 * **Outils d'émulation et pilotes :** les couches de compatibilité ([Wine](https://github.com/wine-mirror/wine), [Proton](https://github.com/valvesoftware/proton), [DXVK](https://github.com/doitsujin/DXVK), [VKD3D-PROTON](https://github.com/HansKristian-Work/vkd3d-proton), [Box64](https://github.com/ptitseb/box64), [FEXCore](https://github.com/FEX-Emu/FEX)) ainsi que les pilotes GPU tiers demeurent la propriété stricte de leurs créateurs respectifs et sont régis par leurs propres licences d'origine.
 
 **3. Clause de non-responsabilité (as-is)**
